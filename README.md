@@ -24,7 +24,10 @@ can be understood by normal humans, and can be sorted and organized by date when
 
 ‎There is no need of an installation. You can extract the archive into a subfolder and run the application from there. 
 Windows will eventually prompt you to install .NET-Framework, that is all you need.
-  
+A Windows Installer package is also available. 
+
+If you like this application, you might also be interested in the “[Import Photos And Videos](https://github.com/NataljaNeumann/ImportPhotosAndVideos)” application.
+
 [Do you need support?](https://github.com/NataljaNeumann/RenameSmartphonePhotos/issues)  
 [Wiki](https://github.com/NataljaNeumann/RenameSmartphonePhoto/wiki)‎
 # Français
@@ -39,7 +42,9 @@ de manière à ce qu'elles puissent être comprises par des humains normaux, et 
 
 ‎L'application prend également en charge les informations supplémentaires enregistrées qui peuvent avoir été créées par les applications "SaveMyFiles" ou "[SyncFolders](https://github.com/NataljaNeumann/SyncFolders)".
 
-‎Il n'y a pas besoin d'installation. Vous pouvez extraire l'archive dans un sous-dossier et exécuter l'application à partir de là. Windows vous demandera éventuellement d'installer .NET-Framework, c'est tout ce dont vous avez besoin.
+‎Il n'y a pas besoin d'installation. Vous pouvez extraire l'archive dans un sous-dossier et exécuter l'application à partir de là. Windows vous demandera éventuellement d'installer .NET-Framework, c'est tout ce dont vous avez besoin. Un package Windows Installer est également disponible.
+
+Si cette application vous plaît, l’application « [Import Photos And Videos](https://github.com/NataljaNeumann/ImportPhotosAndVideos) » pourrait aussi vous intéresser.
   
 [Avez-vous besoin de soutien?](https://github.com/NataljaNeumann/RenameSmartphonePhotos/issues)  
 [Wikia](https://github.com/NataljaNeumann/RenameSmartphonePhotos/wiki)‎
@@ -55,7 +60,9 @@ y organizarse por fecha en que se tomaron. La aplicación realiza varios pasos:
 
 ‎La aplicación también se ocupa de la información guardada adicionalmente que puede haber sido creada por las aplicaciones "SaveMyFiles" o "[SyncFolders](https://github.com/NataljaNeumann/SyncFolders)".
 
-‎No hay necesidad de instalación. Puede extraer el archivo en una subcarpeta y ejecutar la aplicación desde allí. Windows eventualmente le pedirá que instale .NET-Framework, eso es todo lo que necesita.
+‎No hay necesidad de instalación. Puede extraer el archivo en una subcarpeta y ejecutar la aplicación desde allí. Windows eventualmente le pedirá que instale .NET-Framework, eso es todo lo que necesita. También hay disponible un paquete de Windows Installer.
+
+Si te gusta esta aplicación, puede que también te interese la aplicación «[Import Photos And Videos](https://github.com/NataljaNeumann/ImportPhotosAndVideos)».
   
 [¿Necesitas apoyo?](https://github.com/NataljaNeumann/RenameSmartphonePhotos/issues)  
 [Wiki](https://github.com/NataljaNeumann/RenameSmartphonePhotos/wiki)‎
@@ -71,7 +78,9 @@ O aplicativo executa várias etapas:
 
 ‎O aplicativo também cuida das informações salvas adicionalmente que podem ter sido criadas pelos aplicativos "SaveMyFiles" ou "[SyncFolders](https://github.com/NataljaNeumann/SyncFolders)".
 
-‎Não há necessidade de instalação. Você pode extrair o arquivo em uma subpasta e executar o aplicativo a partir daí. O Windows eventualmente solicitará que você instale o .NET-Framework, isso é tudo que você precisa.
+‎Não há necessidade de instalação. Você pode extrair o arquivo em uma subpasta e executar o aplicativo a partir daí. O Windows eventualmente solicitará que você instale o .NET-Framework, isso é tudo que você precisa. Um pacote do Windows Installer também está disponível.
+
+Se você gosta deste aplicativo, talvez também se interesse pelo aplicativo “[Import Photos And Videos](https://github.com/NataljaNeumann/ImportPhotosAndVideos)”.
   
 [Você precisa de suporte?](https://github.com/NataljaNeumann/RenameSmartphonePhotos/issues)  
 [Wiki](https://github.com/NataljaNeumann/RenameSmartphonePhotos/wiki)‎
@@ -87,7 +96,9 @@ L'app esegue diversi passaggi:
 
 ‎L'applicazione si occupa anche delle informazioni aggiuntive salvate che possono essere state create dalle applicazioni "SaveMyFiles" o "[SyncFolders](https://github.com/NataljaNeumann/SyncFolders)".
 
-‎Non è necessaria alcuna installazione. Puoi estrarre l'archivio in una sottocartella ed eseguire l'applicazione da lì. Alla fine Windows ti chiederà di installare .NET-Framework, questo è tutto ciò di cui hai bisogno.
+‎Non è necessaria alcuna installazione. Puoi estrarre l'archivio in una sottocartella ed eseguire l'applicazione da lì. Alla fine Windows ti chiederà di installare .NET-Framework, questo è tutto ciò di cui hai bisogno. È disponibile anche un pacchetto Windows Installer.
+
+Se questa applicazione ti piace, potrebbe interessarti anche l’applicazione “[Import Photos And Videos](https://github.com/NataljaNeumann/ImportPhotosAndVideos)”.
   
 [Hai bisogno di supporto?](https://github.com/NataljaNeumann/RenameSmartphonePhotos/issues)  
 [Wiki](https://github.com/NataljaNeumann/RenameSmartphonePhotos/wiki)‎
@@ -103,7 +114,9 @@ Die App führt mehrere Schritte aus:
 
 ‎Die Anwendung kümmert sich auch um zusätzlich gespeicherte Informationen, die durch die Anwendungen „SaveMyFiles“ oder „[SyncFolders](https://github.com/NataljaNeumann/SyncFolders)“ erstellt wurden.
 
-‎Eine Installation ist nicht erforderlich. Sie können das Archiv in einen Unterordner extrahieren und die Anwendung von dort ausführen. Windows wird Sie eventuell dazu auffordern, das .NET-Framework zu installieren. Das ist alles, was Sie brauchen.
+‎Eine Installation ist nicht erforderlich. Sie können das Archiv in einen Unterordner extrahieren und die Anwendung von dort ausführen. Windows wird Sie eventuell dazu auffordern, das .NET-Framework zu installieren. Das ist alles, was Sie brauchen. Ein Windows-Installer-Paket ist ebenfalls verfügbar.
+
+Wenn Ihnen diese Anwendung gefällt, könnte auch die Anwendung „[Import Photos And Videos](https://github.com/NataljaNeumann/ImportPhotosAndVideos)“ für Sie von Interesse sein.
   
 [Brauchen Sie Unterstützung?](https://github.com/NataljaNeumann/RenameSmartphonePhotos/issues)  
 [Wiki](https://github.com/NataljaNeumann/RenameSmartphonePhotos/wiki)‎
@@ -119,7 +132,9 @@ Die App führt mehrere Schritte aus:
 
 ‎Приложение также заботится о дополнительно сохраненной информации, которая могла быть создана приложениями «SaveMyFiles» или «[SyncFolders](https://github.com/NataljaNeumann/SyncFolders)».
 
-‎Нет необходимости в установке. Вы можете распаковать архив в подпапку и запустить приложение оттуда. Windows в конечном итоге предложит вам установить .NET-Framework, это все, что вам нужно.
+‎Нет необходимости в установке. Вы можете распаковать архив в подпапку и запустить приложение оттуда. Windows в конечном итоге предложит вам установить .NET-Framework, это все, что вам нужно. Также доступен пакет установщика для Windows.
+
+Если вам понравилось это приложение, возможно, вас также заинтересует приложение «[Import Photos And Videos](https://github.com/NataljaNeumann/ImportPhotosAndVideos)».
   
 [Вам нужна поддержка?](https://github.com/NataljaNeumann/RenameSmartphonePhotos/issues)  
 [Вики](https://github.com/NataljaNeumann/RenameSmartphonePhotos/wiki)‎
@@ -135,7 +150,9 @@ Aplikacja wykonuje kilka kroków:
 
 ‎Aplikacja dba również o dodatkowo zapisane informacje, które mogły zostać utworzone przez aplikacje „SaveMyFiles” lub „[SyncFolders](https://github.com/NataljaNeumann/SyncFolders)”.
 
-‎Nie ma potrzeby instalacji. Możesz rozpakować archiwum do podfolderu i stamtąd uruchomić aplikację. System Windows w końcu poprosi Cię o zainstalowanie .NET-Framework, to wszystko, czego potrzebujesz.
+‎Nie ma potrzeby instalacji. Możesz rozpakować archiwum do podfolderu i stamtąd uruchomić aplikację. System Windows w końcu poprosi Cię o zainstalowanie .NET-Framework, to wszystko, czego potrzebujesz. Dostępny jest również pakiet instalatora dla systemu Windows.
+
+Jeśli podoba Ci się ta aplikacja, może zainteresować Cię także aplikacja „[Import Photos And Videos](https://github.com/NataljaNeumann/ImportPhotosAndVideos)”.
   
 [Czy potrzebujesz wsparcia?](https://github.com/NataljaNeumann/RenameSmartphonePhotos/issues)  
 [Вики](https://github.com/NataljaNeumann/RenameSmartphonePhotos/wiki)‎
@@ -151,7 +168,9 @@ smartphone με τρόπο ώστε να είναι κατανοητές από 
 
 ‎Η εφαρμογή φροντίζει επίσης για επιπλέον αποθηκευμένες πληροφορίες που μπορεί να έχουν δημιουργηθεί από τις εφαρμογές "SaveMyFiles" ή "[SyncFolders](https://github.com/NataljaNeumann/SyncFolders)".
 
-‎Δεν χρειάζεται εγκατάσταση. Μπορείτε να εξαγάγετε το αρχείο σε έναν υποφάκελο και να εκτελέσετε την εφαρμογή από εκεί. Τα Windows θα σας ζητήσουν τελικά να εγκαταστήσετε το .NET-Framework, αυτό είναι το μόνο που χρειάζεστε.
+‎Δεν χρειάζεται εγκατάσταση. Μπορείτε να εξαγάγετε το αρχείο σε έναν υποφάκελο και να εκτελέσετε την εφαρμογή από εκεί. Τα Windows θα σας ζητήσουν τελικά να εγκαταστήσετε το .NET-Framework, αυτό είναι το μόνο που χρειάζεστε. Διατίθεται επίσης ένα πακέτο Windows Installer.
+
+Αν σας αρέσει αυτή η εφαρμογή, ίσως σας ενδιαφέρει και η εφαρμογή «[Import Photos And Videos](https://github.com/NataljaNeumann/ImportPhotosAndVideos)».
   
 [Χρειάζεστε υποστήριξη;](https://github.com/NataljaNeumann/RenameSmartphonePhotos/issues)  
 [Wiki](https://github.com/NataljaNeumann/RenameSmartphonePhotos/wiki)‎
@@ -165,7 +184,9 @@ smartphone με τρόπο ώστε να είναι κατανοητές από 
 
 ‎De applicatie zorgt ook voor extra opgeslagen informatie die kan zijn aangemaakt door de applicaties "SaveMyFiles" of "[SyncFolders](https://github.com/NataljaNeumann/SyncFolders)".
 
-‎Er is geen installatie nodig. U kunt het archief uitpakken in een submap en van daaruit de toepassing uitvoeren. Windows zal u uiteindelijk vragen om .NET-Framework te installeren, meer heeft u niet nodig.
+‎Er is geen installatie nodig. U kunt het archief uitpakken in een submap en van daaruit de toepassing uitvoeren. Windows zal u uiteindelijk vragen om .NET-Framework te installeren, meer heeft u niet nodig. Er is ook een Windows Installer-pakket beschikbaar.
+
+Als deze applicatie je bevalt, ben je wellicht ook geïnteresseerd in de applicatie “[Import Photos And Videos](https://github.com/NataljaNeumann/ImportPhotosAndVideos)”.
   
 [Heeft u ondersteuning nodig?](https://github.com/NataljaNeumann/RenameSmartphonePhotos/issues)  
 [Wiki](https://github.com/NataljaNeumann/RenameSmartphonePhotos/wiki)‎
@@ -181,7 +202,9 @@ Appen udfører flere trin:
 
 ‎Applikationen tager sig også af yderligere gemte oplysninger, der kan være oprettet af applikationerne "SaveMyFiles" eller "[SyncFolders](https://github.com/NataljaNeumann/SyncFolders)".
 
-‎Der er ikke behov for en installation. Du kan udpakke arkivet i en undermappe og køre programmet derfra. Windows vil til sidst bede dig om at installere .NET-Framework, det er alt hvad du behøver.
+‎Der er ikke behov for en installation. Du kan udpakke arkivet i en undermappe og køre programmet derfra. Windows vil til sidst bede dig om at installere .NET-Framework, det er alt hvad du behøver. Der findes også en Windows Installer-pakke.
+
+Hvis du kan lide dette program, er du måske også interesseret i programmet ”[Import Photos And Videos](https://github.com/NataljaNeumann/ImportPhotosAndVideos)”.
   
 [Har du brug for støtte?](https://github.com/NataljaNeumann/RenameSmartphonePhotos/issues)  
 [Wiki](https://github.com/NataljaNeumann/RenameSmartphonePhotos/wiki)‎
@@ -197,7 +220,9 @@ Sovellus suorittaa useita vaiheita:
 
 ‎Sovellus huolehtii myös ylimääräisistä tallennetuista tiedoista, jotka on voitu luoda sovelluksilla "SaveMyFiles" tai "[SyncFolders](https://github.com/NataljaNeumann/SyncFolders)".
 
-‎Asennusta ei tarvita. Voit purkaa arkiston alikansioon ja suorittaa sovelluksen sieltä. Windows kehottaa sinua lopulta asentamaan .NET-Frameworkin, se on kaikki mitä tarvitset.
+‎Asennusta ei tarvita. Voit purkaa arkiston alikansioon ja suorittaa sovelluksen sieltä. Windows kehottaa sinua lopulta asentamaan .NET-Frameworkin, se on kaikki mitä tarvitset. Saatavilla on myös Windows Installer -paketti.
+
+Jos pidät tästä sovelluksesta, saatat olla kiinnostunut myös ”[Import Photos And Videos](https://github.com/NataljaNeumann/ImportPhotosAndVideos)”-sovelluksesta.
   
 [Tarvitsetko tukea?](https://github.com/NataljaNeumann/RenameSmartphonePhotos/issues)  
 [Wiki](https://github.com/NataljaNeumann/RenameSmartphonePhotos/wiki)‎
@@ -213,7 +238,9 @@ Appen utför flera steg:
 
 ‎Applikationen tar också hand om ytterligare sparad information som kan ha skapats av applikationerna "SaveMyFiles" eller "[SyncFolders](https://github.com/NataljaNeumann/SyncFolders)".
 
-‎Det behövs ingen installation. Du kan extrahera arkivet i en undermapp och köra programmet därifrån. Windows kommer så småningom att uppmana dig att installera .NET-Framework, det är allt du behöver.
+‎Det behövs ingen installation. Du kan extrahera arkivet i en undermapp och köra programmet därifrån. Windows kommer så småningom att uppmana dig att installera .NET-Framework, det är allt du behöver. Ett Windows Installer-paket finns också tillgängligt.
+
+Om du gillar det här programmet kan du även vara intresserad av programmet ”[Import Photos And Videos](https://github.com/NataljaNeumann/ImportPhotosAndVideos)”.
   
 [Behöver du stöd?](https://github.com/NataljaNeumann/RenameSmartphonePhotos/issues)  
 [Wiki](https://github.com/NataljaNeumann/RenameSmartphonePhotos/wiki)‎
@@ -229,7 +256,9 @@ Uygulama birkaç adımı gerçekleştirir:
 
 ‎Uygulama ayrıca "SaveMyFiles" veya "[SyncFolders](https://github.com/NataljaNeumann/SyncFolders)" uygulamaları tarafından oluşturulmuş olabilecek ek kayıtlı bilgilerle de ilgilenir.
 
-‎Kuruluma gerek yoktur. Arşivi bir alt klasöre çıkarabilir ve uygulamayı oradan çalıştırabilirsiniz. Windows sonunda .NET-Framework'ü yüklemenizi isteyecektir, tek ihtiyacınız olan budur.
+‎Kuruluma gerek yoktur. Arşivi bir alt klasöre çıkarabilir ve uygulamayı oradan çalıştırabilirsiniz. Windows sonunda .NET-Framework'ü yüklemenizi isteyecektir, tek ihtiyacınız olan budur. Bir Windows Installer paketi de mevcuttur.
+
+Bu uygulamayı beğendiyseniz, “[Import Photos And Videos](https://github.com/NataljaNeumann/ImportPhotosAndVideos)” uygulaması da ilginizi çekebilir.
   
 [Desteğe mi ihtiyacınız var?](https://github.com/NataljaNeumann/RenameSmartphonePhotos/issues)  
 [Viki](https://github.com/NataljaNeumann/RenameSmartphonePhotos/wiki)‎
@@ -244,7 +273,9 @@ Uygulama birkaç adımı gerçekleştirir:
 
 ‎该应用程序还关心可能由应用程序「SaveMyFiles」或「[SyncFolders](https://github.com/NataljaNeumann/SyncFolders)」创建的附加保存信息。
 
-‎无需安装。您可以将存档提取到子文件夹中并从那里运行应用程序。 Windows 最终会提示您安装 .NET-Framework，这就是您所需要的。
+‎无需安装。您可以将存档提取到子文件夹中并从那里运行应用程序。 Windows 最终会提示您安装 .NET-Framework，这就是您所需要的。 此外还提供 Windows 安装程序包。
+
+如果您喜欢这款应用程序，或许也会对“[Import Photos And Videos](https://github.com/NataljaNeumann/ImportPhotosAndVideos)”应用程序感兴趣。
   
 [您需要支持吗？](https://github.com/NataljaNeumann/RenameSmartphonePhotos/issues)  
 [维基百科](https://github.com/NataljaNeumann/RenameSmartphonePhotos/wiki)  
@@ -260,7 +291,9 @@ RenameSmartphonePhotos 是一款應用程序，可協助您以普通人可以理
 
 ‎該應用程式還關心可能由應用程式「SaveMyFiles」或「[SyncFolders](https://github.com/NataljaNeumann/SyncFolders)」創建的附加保存資訊。
 
-‎無需安裝。您可以將存檔提取到子資料夾中並從那裡運行應用程式。 Windows 最終會提示您安裝 .NET-Framework，這就是您所需要的。
+‎無需安裝。您可以將存檔提取到子資料夾中並從那裡運行應用程式。 Windows 最終會提示您安裝 .NET-Framework，這就是您所需要的。此外也提供 Windows 安裝程式套件。
+
+如果您喜歡這個應用程式，或許也會對「[Import Photos And Videos](https://github.com/NataljaNeumann/ImportPhotosAndVideos)」應用程式感興趣。
   
 [您需要支援嗎？](https://github.com/NataljaNeumann/RenameSmartphonePhotos/issues)  
 [維基百科](https://github.com/NataljaNeumann/RenameSmartphonePhotos/wiki)‎
@@ -275,7 +308,9 @@ RenameSmartphonePhotos 是一款應用程序，可協助您以普通人可以理
 
 ‎このアプリケーションは、アプリケーション「SaveMyFiles」または「[SyncFolders](https://github.com/NataljaNeumann/SyncFolders)」によって作成された追加の保存情報も処理します。
 
-‎インストールの必要はありません。アーカイブをサブフォルダーに抽出し、そこからアプリケーションを実行できます。最終的に Windows は .NET-Framework をインストールするように求めるメッセージを表示します。必要なのはそれだけです。
+‎インストールの必要はありません。アーカイブをサブフォルダーに抽出し、そこからアプリケーションを実行できます。最終的に Windows は .NET-Framework をインストールするように求めるメッセージを表示します。必要なのはそれだけです。 Windowsインストーラーパッケージも用意されています。
+
+このアプリケーションを気に入っていただけたなら、「[Import Photos And Videos](https://github.com/NataljaNeumann/ImportPhotosAndVideos)」アプリケーションにもご興味を持たれるかもしれません。
   
 [サポートが必要ですか?](https://github.com/NataljaNeumann/RenameSmartphonePhotos/issues)  
 [ウィキ](https://github.com/NataljaNeumann/RenameSmartphonePhotos/wiki)‎
@@ -292,7 +327,10 @@ RenameSmartphonePhotos 是一款應用程序，可協助您以普通人可以理
 
 ‎설치가 필요하지 않습니다. 아카이브를 하위 폴더에 추출하고 거기에서 애플리케이션을 실행할 수 있습니다. 
 Windows는 결국 .NET-Framework를 설치하라는 메시지를 표시합니다. 이것이 필요한 전부입니다.
-  
+Windows 설치 관리자(Windows Installer) 패키지도 제공됩니다.
+
+이 애플리케이션이 마음에 드신다면, '[Import Photos And Videos](https://github.com/NataljaNeumann/ImportPhotosAndVideos)' 애플리케이션에도 관심이 있으실 수 있습니다.
+
 [지원이 필요합니까?](https://github.com/NataljaNeumann/RenameSmartphonePhotos/issues)  
 [위키](https://github.com/NataljaNeumann/RenameSmartphonePhotos/wiki)‎
 # भारतीय में
@@ -306,7 +344,9 @@ Windows는 결국 .NET-Framework를 설치하라는 메시지를 표시합니다
 
 ‎एप्लिकेशन अतिरिक्त रूप से सहेजी गई जानकारी का भी ध्यान रखता है जो "SaveMyFiles" या "[SyncFolders](https://github.com/NataljaNeumann/SyncFolders)" एप्लिकेशन द्वारा बनाई गई हो सकती है।
 
-‎किसी इंस्टालेशन की कोई आवश्यकता नहीं है. आप संग्रह को एक सबफ़ोल्डर में निकाल सकते हैं और वहां से एप्लिकेशन चला सकते हैं। विंडोज़ अंततः आपको .NET-Framework इंस्टॉल करने के लिए कहेगा, बस आपको बस इतना ही चाहिए।
+‎किसी इंस्टालेशन की कोई आवश्यकता नहीं है. आप संग्रह को एक सबफ़ोल्डर में निकाल सकते हैं और वहां से एप्लिकेशन चला सकते हैं। विंडोज़ अंततः आपको .NET-Framework इंस्टॉल करने के लिए कहेगा, बस आपको बस इतना ही चाहिए। एक विंडोज़ इंस्टॉलर पैकेज भी उपलब्ध है। 
+
+अगर आपको यह एप्लिकेशन पसंद है, तो शायद आपको “[Import Photos And Videos](https://github.com/NataljaNeumann/ImportPhotosAndVideos)” एप्लिकेशन में भी दिलचस्पी हो।
   
 [क्या आपको समर्थन की आवश्यकता है?](https://github.com/NataljaNeumann/RenameSmartphonePhotos/issues)  
 [विकि](https://github.com/NataljaNeumann/RenameSmartphonePhotos/wiki)‏
@@ -321,7 +361,9 @@ Windows는 결국 .NET-Framework를 설치하라는 메시지를 표시합니다
 
 ‏يهتم التطبيق أيضًا بالمعلومات المحفوظة الإضافية التي يمكن إنشاؤها بواسطة تطبيقات "SaveMyFiles" أو "[SyncFolders](https://github.com/NataljaNeumann/SyncFolders)".
 
-‏ليست هناك حاجة للتثبيت. يمكنك استخراج الأرشيف إلى مجلد فرعي وتشغيل التطبيق من هناك. سيطالبك Windows في النهاية بتثبيت ‎.NET-Framework‏ ، وهذا هو كل ما تحتاجه.
+‏ليست هناك حاجة للتثبيت. يمكنك استخراج الأرشيف إلى مجلد فرعي وتشغيل التطبيق من هناك. سيطالبك Windows في النهاية بتثبيت ‎.NET-Framework‏ ، وهذا هو كل ما تحتاجه. تتوفر أيضاً حزمة تثبيت لنظام ويندوز (Windows Installer).
+
+إذا أعجبك هذا التطبيق، فقد يهمك أيضاً تطبيق "[Import Photos And Videos](https://github.com/NataljaNeumann/ImportPhotosAndVideos)".
 
 ‏[هل تحتاج إلى دعم؟](https://github.com/NataljaNeumann/RenameSmartphonePhotos/issues)  
 [ويكي](https://github.com/NataljaNeumann/RenameSmartphonePhotos/wiki)
@@ -337,7 +379,9 @@ Windows는 결국 .NET-Framework를 설치하라는 메시지를 표시합니다
 
 ‏האפליקציה גם דואגת למידע שמור נוסף שיכול להיווצר על ידי האפליקציות "SaveMyFiles" או "[SyncFolders](https://github.com/NataljaNeumann/SyncFolders)".
 
-‏אין צורך בהתקנה. אתה יכול לחלץ את הארכיון לתוך תיקיית משנה ולהפעיל את היישום משם. Windows בסופו של דבר ינחה אותך להתקין את ‎.NET-Framework‏ , זה כל מה שאתה צריך.
+‏אין צורך בהתקנה. אתה יכול לחלץ את הארכיון לתוך תיקיית משנה ולהפעיל את היישום משם. Windows בסופו של דבר ינחה אותך להתקין את ‎.NET-Framework‏ , זה כל מה שאתה צריך. זמינה גם חבילת התקנה עבור Windows.
+
+אם אהבתם יישום זה, ייתכן שתתעניינו גם ביישום "[Import Photos And Videos](https://github.com/NataljaNeumann/ImportPhotosAndVideos)".
 
 ‏[האם אתה צריך תמיכה?](https://github.com/NataljaNeumann/RenameSmartphonePhotos/issues)  
 [ויקי](https://github.com/NataljaNeumann/RenameSmartphonePhotos/wiki)
